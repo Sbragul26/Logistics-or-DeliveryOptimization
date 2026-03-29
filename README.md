@@ -99,7 +99,7 @@ Best plan (smallest distance gap)
    ```
 3. **Run the main program:**
    ```bash
-   python src/deliverymanager.py
+   python src/main.py
    ```
 
 - Output files will be saved in the `results/` folder.
