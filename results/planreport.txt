@@ -1,0 +1,52 @@
+--- Quick Assign ---
+
+DELIVERY SCHEDULE
+Courier A
+  Stops         : A107, A113, L39, L42, L36, A120, A103, A128, L43, A122, L32, L38, A127, A118
+  Distance      : 343.0 km
+
+Courier B
+  Stops         : A123, L45, A104, L48, A126, A105, A119, A108, L37, L46, L40, L31, A115, A109, L41, A121, A112, A102, L50, A124
+  Distance      : 311.0 km
+
+Courier C
+  Stops         : A101, A116, L33, A110, L30, A117, A125, A114, L34, A111, L49, L35, A129, L47, L44, A106
+  Distance      : 323.0 km
+
+Distance Spread : 32.0
+--------------------------------------------------
+--- Priority Sorter ---
+
+DELIVERY SCHEDULE
+Courier A
+  Stops         : A120, L48, A104, L39, A123, A107, L31, A128, A103, A125, A117, A119, A124, A127, L38, A112, A121, A109
+  Distance      : 325.0 km
+
+Courier B
+  Stops         : A126, L36, L33, A116, A101, A122, L43, L34, L46, A108, A105, A106, L44, A102, A129, L35, A115
+  Distance      : 326.0 km
+
+Courier C
+  Stops         : L30, A110, L42, L45, A113, L49, A111, L40, A114, L37, A118, L50, L47, L32, L41
+  Distance      : 326.0 km
+
+Distance Spread : 1.0
+This is the Most Balanced Plan
+--------------------------------------------------
+--- Fair Share ---
+
+DELIVERY SCHEDULE
+Courier A
+  Stops         : A120, L48, A104, L39, A123, A107, L31, A128, A103, A125, A117, A119, A124, A127, L38, A112, A121, A109
+  Distance      : 325.0 km
+
+Courier B
+  Stops         : A126, L36, L33, A116, A101, A122, L43, L34, L46, A108, A105, A106, L44, A102, A129, L35, A115
+  Distance      : 326.0 km
+
+Courier C
+  Stops         : L30, A110, L42, L45, A113, L49, A111, L40, A114, L37, A118, L50, L47, L32, L41
+  Distance      : 326.0 km
+
+Distance Spread : 1.0
+--------------------------------------------------

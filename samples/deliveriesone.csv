@@ -1,0 +1,51 @@
+LocationID,Distance,Priority
+A101,21 km,High
+A102,8,Low
+A103,15,Medium
+A104,33 km,High
+A105,6km,Medium
+A106,27,Low
+A107,14,High
+A108,11 km,Medium
+A109,4,Low
+A110,41 km,High
+A111,19,Medium
+A112,7,Low
+A113,23 km,High
+A114,13,Medium
+A115,3 km,Low
+A116,29,High
+A117,10 km,Medium
+A118,38,Low
+A119,9,Medium
+A120,52 km,High
+A121,5,Low
+A122,24 km,Medium
+A123,16,High
+A124,17 km,Low
+A125,12,Medium
+A126,48 km,High
+A127,15,Low
+A128,18 km,Medium
+A129,7,Low
+L30,48 km,High
+L31,21 km,Medium
+L32,7,Low
+L33,33 km,High
+L34,16,Medium
+L35,5 km,Low
+L36,42,High
+L37,12 km,Medium
+L38,9,Low
+L39,30 km,High
+L40,18,Medium
+L41,4 km,Low
+L42,36,High
+L43,20 km,Medium
+L44,11,Low
+L45,26 km,High
+L46,15,Medium
+L47,8 km,Low
+L48,38,High
+L49,23 km,Medium
+L50,10,Low
